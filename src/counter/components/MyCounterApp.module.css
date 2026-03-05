@@ -1,0 +1,9 @@
+.btn--primary {
+    border: none;
+    background-color: #212121;
+    border-radius: .3rem;
+    padding: .4rem .6rem;
+    width: fit-content;
+    color: #e1e1e1;
+    border: 1px solid #5f5f5f;
+}
